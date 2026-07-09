@@ -1495,14 +1495,14 @@ export default function Home() {
                   <div className="border-t border-border pt-4 space-y-4">
                     <div>
                       <h4 className="font-bold text-foreground flex items-center gap-2">
-                        <GraduationCap className="w-5 h-5 text-primary" />
-                        Education & Qualifications
+                        {/* <GraduationCap className="w-5 h-5 text-primary" /> */}
+                        {/* Education & Qualifications */}
                         <br />
                         <span className="text-xs font-normal text-foreground/70">
-                          शिक्षा और योग्यताएँ
+                          {/* शिक्षा और योग्यताएँ */}
                         </span>
                       </h4>
-                      <ul className="list-disc list-inside text-sm text-foreground/80 space-y-1 mt-2">
+                      {/* <ul className="list-disc list-inside text-sm text-foreground/80 space-y-1 mt-2">
                         <li>Bachelor of Homeopathic Medicine & Surgery (BHMS)</li>
                         <li>MD (Homeopathy) – Gold Medalist</li>
                         <li>Diploma in Clinical Research</li>
@@ -1513,10 +1513,10 @@ export default function Home() {
                           <br /> क्लिनिकल रिसर्च में डिप्लोमा
                           <br /> उन्नत होम्योपैथिक चिकित्सा में प्रमाणित)
                         </li>
-                      </ul>
+                      </ul> */}
                     </div>
 
-                    <div>
+                    {/* <div>
                       <h4 className="font-bold text-foreground flex items-center gap-2">
                         <Award className="w-5 h-5 text-primary" />
                         Memberships & Recognitions
@@ -1535,7 +1535,7 @@ export default function Home() {
                           <br /> अंतर्राष्ट्रीय होम्योपैथी जर्नल में प्रकाशित शोध)
                         </li>
                       </ul>
-                    </div>
+                    </div> */}
 
                     <div>
                       <h4 className="font-bold text-foreground flex items-center gap-2">
@@ -1694,14 +1694,14 @@ export default function Home() {
                   <div className="border-t border-border pt-4 space-y-4">
                     <div>
                       <h4 className="font-bold text-foreground flex items-center gap-2">
-                        <GraduationCap className="w-5 h-5 text-primary" />
-                        Education & Qualifications
+                        {/* <GraduationCap className="w-5 h-5 text-primary" /> */}
+                        {/* Education & Qualifications */}
                         <br />
                         <span className="text-xs font-normal text-foreground/70">
-                          शिक्षा और योग्यताएँ
+                          {/* शिक्षा और योग्यताएँ */}
                         </span>
                       </h4>
-                      <ul className="list-disc list-inside text-sm text-foreground/80 space-y-1 mt-2">
+                      {/* <ul className="list-disc list-inside text-sm text-foreground/80 space-y-1 mt-2">
                         <li>MBA in Healthcare Management</li>
                         <li>Bachelor's in Business Administration</li>
                         <li>Certified in Patient Experience Leadership</li>
@@ -1712,7 +1712,7 @@ export default function Home() {
                           <br /> रोगी अनुभव नेतृत्व में प्रमाणित
                           <br /> अस्पताल प्रशासन में डिप्लोमा)
                         </li>
-                      </ul>
+                      </ul> */}
                     </div>
 
                     <div>
