@@ -1,6 +1,6 @@
 import type React from "react";
 import type { Metadata } from "next";
-import { Manrope, Source_Sans_3 } from "next/font/google";
+import { Manrope, Noto_Sans_Devanagari, Source_Sans_3 } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 // @ts-ignore
 import "./globals.css";
@@ -11,6 +11,13 @@ import Chatbot from "@/components/chatbot";
 const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-manrope",
+  display: "swap",
+});
+
+const devanagari = Noto_Sans_Devanagari({
+  weight: ["400", "500", "600", "700"],
+  subsets: ["devanagari"],
+  variable: "--font-devanagari",
   display: "swap",
 });
 
@@ -36,7 +43,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${manrope.variable} ${sourceSans.variable} font-home-body bg-home-bg text-home-text antialiased`}
+        className={`${manrope.variable} ${sourceSans.variable} ${devanagari.variable} font-home-body bg-home-bg text-home-text antialiased`}
       >
         <Navigation />
         {children}

@@ -4,6 +4,8 @@ import type React from "react";
 import type { LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import { useState } from "react";
+import Image from "next/image";
+import AmbientParticles from "@/components/three/ambient-particles";
 import { Mail, Phone, MapPin, Clock, Send, CheckCircle, ChevronDown, ChevronUp, Facebook, Instagram, Youtube, AlertCircle, Award } from "lucide-react";
 import { submitContact } from "@/app/actions/contact";
 import {
@@ -151,6 +153,10 @@ export default function Contact() {
       )}
 
       <section className={pageHeroClass}>
+        <div className="absolute inset-0 -z-20">
+          <Image src="/images/contact.png" alt="" fill sizes="100vw" className="object-cover opacity-15" />
+        </div>
+        <AmbientParticles />
         <div className="mx-auto flex max-w-6xl flex-col items-start">
           <p className={eyebrowClass}>Get in touch</p>
           <h1 className={pageTitleClass}>Contact us</h1>

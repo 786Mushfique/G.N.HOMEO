@@ -2,6 +2,7 @@
 
 import type React from "react";
 import { useState } from "react";
+import AmbientParticles from "@/components/three/ambient-particles";
 import { Video, MessageCircle, Phone, Clock, CheckCircle, MapPin, Shield, Sparkles, ArrowRight } from "lucide-react";
 import { submitConsultation } from "@/app/actions/consultation";
 import {
@@ -116,6 +117,7 @@ export default function Consultation() {
   return (
     <main>
       <section className={pageHeroClass}>
+        <AmbientParticles />
         <div className="mx-auto flex max-w-6xl flex-col items-center text-center">
           <p className={`${eyebrowClass} inline-flex items-center gap-2`}>
             <Shield size={14} aria-hidden="true" />

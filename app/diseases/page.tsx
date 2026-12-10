@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import AmbientParticles from "@/components/three/ambient-particles";
 import { Search, X } from "lucide-react";
 import { bookingButtonClass, eyebrowClass, fieldClass, pageHeroClass, pageTitleClass, secondaryButtonClass } from "@/lib/styles";
 
@@ -153,6 +154,7 @@ export default function Diseases() {
   return (
     <main>
       <section className={pageHeroClass}>
+        <AmbientParticles />
         <div className="mx-auto flex max-w-6xl flex-col items-center text-center">
           <p className={eyebrowClass}>Comprehensive care</p>
           <h1 className={pageTitleClass}>

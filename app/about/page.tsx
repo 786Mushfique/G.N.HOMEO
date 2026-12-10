@@ -1,5 +1,6 @@
 import { Award, Heart, Users, Leaf, Clock, MapPin, Phone, Sparkles } from "lucide-react";
 import Image from "next/image";
+import AmbientParticles from "@/components/three/ambient-particles";
 import {
   bookingButtonClass,
   cardClass,
@@ -50,6 +51,7 @@ export default function About() {
   return (
     <main>
       <section className={pageHeroClass}>
+        <AmbientParticles />
         <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">
           <div className="space-y-5">
             <p className={eyebrowClass}>Trusted since 1990</p>
@@ -78,11 +80,11 @@ export default function About() {
 
           <div className="relative mx-auto w-full max-w-md">
             <Image
-              src="https://bizimages.withfloats.com/actual/67b55e51d62329b6bb7d6b1a.jpg"
-              alt="Dr. M.H. Rizwi"
-              width={500}
-              height={500}
-              className="aspect-square w-full rounded-3xl object-cover shadow-md"
+              src="/images/doctor-about.png"
+              alt="Dr. M.H. Rizwi at his consultation desk"
+              width={777}
+              height={609}
+              className="aspect-[4/5] w-full rounded-3xl object-cover object-[center_30%] shadow-md"
               priority
             />
             <div className="absolute -bottom-4 -left-4 rounded-2xl bg-home-bg px-5 py-3 shadow-md">
@@ -153,6 +155,40 @@ export default function About() {
         </div>
       </section>
 
+      <section className="px-5 pb-16 md:pb-20">
+        <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-14">
+          <div className="overflow-hidden rounded-3xl shadow-md">
+            <Image
+              src="/images/outsideimage.png"
+              alt="G.N. Homeo Clinic exterior at night, with the clinic signboard and patients waiting outside"
+              width={1119}
+              height={858}
+              className="h-auto w-full object-cover"
+            />
+          </div>
+          <div className="space-y-4">
+            <p className={eyebrowClass}>Visit our clinic</p>
+            <h2 className={`${sectionHeadingClass} mt-3`}>Find us in Purnea</h2>
+            <p className="leading-relaxed text-home-text">
+              The clinic is at Club Market Kachhari Hata, near the DTO Office on Commissioner Road, Purnea. Walk in
+              or book ahead to plan your visit.
+            </p>
+            <p className="text-sm text-home-text/70">
+              पूर्णिया में क्लब मार्केट कछहरी हाटा, डीटीओ ऑफिस के पास, कमिश्नर रोड पर स्थित हमारे क्लिनिक में आएँ।
+            </p>
+          </div>
+        </div>
+        <div className="mx-auto mt-10 max-w-6xl overflow-hidden rounded-2xl border border-home-teal/15 shadow-sm">
+          <Image
+            src="/images/gnh.jpg"
+            alt="G.N. Homeo Clinic banner with the clinic logo and a homeopathy quote"
+            width={1024}
+            height={256}
+            className="h-auto w-full object-cover"
+          />
+        </div>
+      </section>
+
       <section className="bg-home-aqua/40 px-5 py-16 md:py-20">
         <div className="mx-auto max-w-6xl">
           <div className="mb-12 text-center">
@@ -186,7 +222,7 @@ export default function About() {
 
               <div className="grid gap-4">
                 <article className={cardClass}>
-                  <h4 className="flex items-center gap-2 font-semibold text-home-deep">
+                  <h4 className="flex items-center gap-2 font-home-heading font-semibold text-home-deep">
                     <Sparkles size={16} className="text-home-teal" aria-hidden="true" />
                     Professional Expertise
                   </h4>
@@ -200,7 +236,7 @@ export default function About() {
                 </article>
 
                 <article className={cardClass}>
-                  <h4 className="flex items-center gap-2 font-semibold text-home-deep">
+                  <h4 className="flex items-center gap-2 font-home-heading font-semibold text-home-deep">
                     <Award size={16} className="text-home-teal" aria-hidden="true" />
                     Experience
                   </h4>
@@ -215,7 +251,7 @@ export default function About() {
                 </article>
 
                 <article className={cardClass}>
-                  <h4 className="flex items-center gap-2 font-semibold text-home-deep">
+                  <h4 className="flex items-center gap-2 font-home-heading font-semibold text-home-deep">
                     <Heart size={16} className="text-home-teal" aria-hidden="true" />
                     Treatment Philosophy
                   </h4>
@@ -229,7 +265,7 @@ export default function About() {
                 </article>
 
                 <article className={cardClass}>
-                  <h4 className="font-semibold text-home-deep">Specializations</h4>
+                  <h4 className="font-home-heading font-semibold text-home-deep">Specializations</h4>
                   <p className="mb-3 text-sm text-home-text/70">विशेषज्ञताएँ</p>
                   <ul className="flex flex-wrap gap-2">
                     {specializations.map((spec) => (

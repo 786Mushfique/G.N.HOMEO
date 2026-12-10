@@ -15,7 +15,7 @@ export const sectionTitleClass =
 
 export const cardClass = `rounded-2xl border border-home-teal/15 bg-home-bg/80 p-6 shadow-sm md:p-8 ${pressable}`;
 
-export const pageHeroClass = "relative overflow-hidden bg-home-aqua/50 px-5 py-20 md:py-24";
+export const pageHeroClass = "relative isolate overflow-hidden bg-home-aqua/50 px-5 py-20 md:py-24";
 
 export const pageTitleClass =
   "mt-3 font-home-heading text-4xl font-bold leading-tight text-home-deep md:text-5xl";

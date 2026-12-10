@@ -3,7 +3,8 @@
 import Image from "next/image";
 import { useMemo, useState, type KeyboardEvent } from "react";
 import { X, ChevronLeft, ChevronRight, Grid3x3, Camera } from "lucide-react";
-import { eyebrowClass, pageHeroClass, pageTitleClass } from "@/lib/styles";
+import AmbientParticles from "@/components/three/ambient-particles";
+import { eyebrowClass, pageHeroClass, pageTitleClass, sectionTitleClass } from "@/lib/styles";
 
 type GalleryImage = {
   src: string;
@@ -23,6 +24,20 @@ const galleryImages: GalleryImage[] = [
   { src: "/images/gallery-8.jpg", alt: "G.N. Homeo Clinic - Organized Shelves", category: "Clinic", title: "Organized Medicine Shelves" },
   { src: "/images/gallery-9.jpg", alt: "Dr. M.H. Rizwi - At Work", category: "Services", title: "Dr. M.H. Rizwi at Work" },
   { src: "/images/gallery-10.jpg", alt: "G.N. Homeo Clinic - Entrance", category: "Clinic", title: "Clinic Entrance" },
+  { src: "/images/outsideimage.png", alt: "G.N. Homeo Clinic exterior at night, with the clinic signboard", category: "Clinic", title: "Clinic Exterior at Night" },
+  { src: "/images/doctor.jpg", alt: "Dr. M.H. Rizwi at the clinic counter", category: "Services", title: "At the Clinic Counter" },
+  { src: "/images/doctor-home.png", alt: "Dr. M.H. Rizwi writing case notes at the dispensary desk", category: "Services", title: "Case Notes" },
+  { src: "/images/doctor-about.png", alt: "Dr. M.H. Rizwi at his consultation desk", category: "Services", title: "Consultation Desk" },
+  { src: "/images/gnh.jpg", alt: "G.N. Homeo Clinic banner with the clinic logo and a homeopathy quote", category: "Clinic", title: "Clinic Banner" },
+  { src: "/images/gnh2.jpg", alt: "Portrait of a G.N. Homeo Clinic team member", category: "Services", title: "Clinic Team Portrait" },
+  { src: "/images/manager.jpg", alt: "Portrait of a G.N. Homeo Clinic team member", category: "Services", title: "Team Portrait" },
+  { src: "/images/saqlain.jpeg", alt: "G.N. Homeo Clinic care poster with homeopathy messages", category: "Medicines", title: "Homeopathy Care Poster" },
+];
+
+const clinicVideos = [
+  { src: "/images/GNHomeoClinic.mp4", title: "G.N. Homeo Clinic" },
+  { src: "/images/gn1.mp4", title: "Clinic video 1" },
+  { src: "/images/gn2.mp4", title: "Clinic video 2" },
 ];
 
 const lightboxButtonClass =
@@ -64,13 +79,16 @@ export default function Gallery() {
   return (
     <main onKeyDown={handleKeyDown} tabIndex={0} className="outline-none">
       <section className={pageHeroClass}>
-        <div className="absolute inset-0 -z-0">
-          <img
-            src="https://images.tv9gujarati.com/wp-content/uploads/2024/12/5-44.jpg"
-            alt="Various homeopathic medicines"
-            className="h-full w-full object-cover opacity-15"
+        <div className="absolute inset-0 -z-20">
+          <Image
+            src="/images/outsideimage.png"
+            alt=""
+            fill
+            sizes="100vw"
+            className="object-cover opacity-15"
           />
         </div>
+        <AmbientParticles />
         <div className="relative mx-auto flex max-w-6xl flex-col items-center text-center">
           <p className={`${eyebrowClass} inline-flex items-center gap-2`}>
             <Camera size={14} aria-hidden="true" />
@@ -136,6 +154,37 @@ export default function Gallery() {
               ))}
             </ul>
           )}
+        </div>
+      </section>
+
+      <section className="bg-home-aqua/40 px-5 py-16 md:py-20" aria-labelledby="video-tour-heading">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-12 text-center">
+            <p className={eyebrowClass}>Video tour</p>
+            <h2 id="video-tour-heading" className={sectionTitleClass}>
+              Step inside the clinic
+            </h2>
+          </div>
+          <ul className="grid gap-6 md:grid-cols-3">
+            {clinicVideos.map((video) => (
+              <li
+                key={video.src}
+                className="overflow-hidden rounded-2xl border border-home-teal/15 bg-home-bg shadow-sm"
+              >
+                <video
+                  src={video.src}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  aria-label={video.title}
+                  className="aspect-video w-full bg-home-deep object-cover"
+                >
+                  Your browser does not support the video tag.
+                </video>
+                <p className="p-4 font-home-heading font-semibold text-home-deep">{video.title}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
