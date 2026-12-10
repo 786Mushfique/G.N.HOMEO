@@ -18,7 +18,6 @@
 //   consultation: `We offer three types of consultations:\n1. Video Consultations - Face-to-face online\n2. Chat Consultations - Text-based\n3. Phone Consultations - Voice calls\n\nContact us on WhatsApp: ${clinicInfo.whatsapp}`,
 //   hours: `Our clinic hours are:\n${clinicInfo.hours}\n\nLocation: ${clinicInfo.location}`,
 //   free: `We offer free checkups for new patients! This is a great opportunity to understand your health condition and explore homeopathic treatment options. Contact us on WhatsApp: ${clinicInfo.whatsapp}`,
-//   donation: `Your donations help us provide free consultations and medicines to those in need. You can donate via Paytm UPI: ${clinicInfo.upi}. Every contribution makes a difference!`,
 //   medicines: `We stock a wide range of high-quality homeopathic medicines from reputed manufacturers. Our pharmacist can help you find the right medicine for your condition.`,
 //   homeopathy: `Homeopathy is a natural, holistic system of medicine that treats the whole person, not just symptoms. It's safe, effective, and has no side effects. Ask us more about how it can help you!`,
 //   contact: `You can reach us on WhatsApp: ${clinicInfo.whatsapp}\nLocation: ${clinicInfo.location}\nClinic Hours: ${clinicInfo.hours}`,
