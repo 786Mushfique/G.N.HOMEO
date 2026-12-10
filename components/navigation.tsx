@@ -108,7 +108,6 @@ export default function Navigation() {
     { href: "/diseases", label: "Diseases" },
     { href: "/consultation", label: "Consultation" },
     { href: "/gallery", label: "Gallery" },
-    { href: "/donation", label: "Donation" },
     { href: "/contact", label: "Contact" },
   ];
 
