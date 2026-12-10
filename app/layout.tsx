@@ -1,44 +1,6 @@
-
-// import type React from "react"
-// import type { Metadata } from "next"
-// import { Geist, Geist_Mono } from "next/font/google"
-// import { Analytics } from "@vercel/analytics/next"
-// import "./globals.css"
-// import Navigation from "@/components/navigation"
-// import Footer from "@/components/footer"
-// import Chatbot from "@/components/chatbot"
-
-// const _geist = Geist({ subsets: ["latin"] })
-// const _geistMono = Geist_Mono({ subsets: ["latin"] })
-
-// export const metadata: Metadata = {
-//   title: "G.N.Homeo Clinic - Healing Naturally with Homeopathy",
-//   description: "Dr. M.H. Rizwi - 35 years of homeopathic expertise. Free consultations via video call, chat, or phone.",
-//   generator: "v0.app",
-// }
-
-// export default function RootLayout({
-//   children,
-// }: Readonly<{
-//   children: React.ReactNode
-// }>) {
-//   return (
-//     <html lang="en">
-//       <body className={`font-sans antialiased`}>
-//         <Navigation />
-//         {children}
-//         <Chatbot />
-//         <Footer />
-//         <Analytics />
-//       </body>
-//     </html>
-//   )
-// }
-
-
 import type React from "react";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Manrope, Source_Sans_3 } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 // @ts-ignore
 import "./globals.css";
@@ -46,11 +8,21 @@ import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import Chatbot from "@/components/chatbot";
 
-const _geist = Geist({ subsets: ["latin"] });
-const _geistMono = Geist_Mono({ subsets: ["latin"] });
+const manrope = Manrope({
+  subsets: ["latin"],
+  variable: "--font-manrope",
+  display: "swap",
+});
+
+const sourceSans = Source_Sans_3({
+  subsets: ["latin"],
+  variable: "--font-source-sans",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
-  title: "G.N.Homeo Clinic - Healing Naturally with Homeopathy | जी.एन.होमियो क्लिनिक - प्राकृतिक चिकित्सा द्वारा उपचार",
+  title:
+    "G.N.Homeo Clinic - Healing Naturally with Homeopathy | जी.एन.होमियो क्लिनिक - प्राकृतिक चिकित्सा द्वारा उपचार",
   description:
     "Dr. M.H. Rizwi - 35 years of homeopathic expertise. Free consultations via video call, chat, or phone. | डॉ. एम.एच. रिज़वी - 35 वर्षों का होम्योपैथिक अनुभव। वीडियो कॉल, चैट या फोन द्वारा निःशुल्क परामर्श उपलब्ध।",
   generator: "v0.app",
@@ -63,27 +35,18 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`font-sans antialiased`}>
-        {/* 🌐 Navigation Bar */}
+      <body
+        className={`${manrope.variable} ${sourceSans.variable} font-home-body bg-home-bg text-home-text antialiased`}
+      >
         <Navigation />
-
-        {/* 🌿 Main Page Content */}
         {children}
-
-        {/* 🤖 Chatbot Section - bilingual message */}
         <Chatbot />
-
-        {/* 🌍 Footer Section */}
         <Footer />
-
-        {/* 📊 Analytics */}
         <Analytics />
-
-        {/* Optional bilingual accessibility note */}
-        <div className="text-center text-sm text-gray-500 py-4">
+        <div className="py-4 text-center text-sm text-home-text/70">
           <p>
             Healing Naturally with Homeopathy |{" "}
-            <span className="font-semibold">
+            <span className="font-semibold text-home-deep">
               प्राकृतिक होम्योपैथिक उपचार से स्वास्थ्य लाभ पाएं
             </span>
           </p>
@@ -92,8 +55,3 @@ export default function RootLayout({
     </html>
   );
 }
-
-
-
-
-

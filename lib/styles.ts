@@ -14,3 +14,13 @@ export const sectionTitleClass =
   "mt-3 font-home-heading text-3xl font-bold leading-tight text-home-deep md:text-4xl";
 
 export const cardClass = `rounded-2xl border border-home-teal/15 bg-home-bg/80 p-6 shadow-sm md:p-8 ${pressable}`;
+
+export const pageHeroClass = "relative overflow-hidden bg-home-aqua/50 px-5 py-20 md:py-24";
+
+export const pageTitleClass =
+  "mt-3 font-home-heading text-4xl font-bold leading-tight text-home-deep md:text-5xl";
+
+export const labelClass = "mb-1.5 block text-sm font-semibold text-home-deep";
+
+export const fieldClass =
+  "w-full rounded-xl border border-home-teal/25 bg-home-bg px-4 py-3 text-home-text placeholder:text-home-text/50 focus:border-home-teal focus:outline-none focus:ring-2 focus:ring-home-teal/40";
